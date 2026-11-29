@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T02:02:00.556Z",
+  "updatedAt": "2026-11-29T00:42:04.763Z",
   "source": "cctv",
   "series": [
     {
@@ -97,11 +97,11 @@
         "艺术"
       ],
       "desc": "以游戏、歌唱和动手活动为主的幼儿节目，适合培养节奏感、形状认知和表达。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/11/21/72149524176946bb92a641bb60dcb9ba-1.jpg",
-      "latest": "《七巧板》 20261121 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
-      "latestTime": 1795227021840,
-      "latestGuid": "72149524176946bb92a641bb60dcb9ba",
-      "count": 944,
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/11/28/31e0606d2edf45d099d85f5f3878841d-1.jpg",
+      "latest": "《七巧板》 20261128 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
+      "latestTime": 1795834351817,
+      "latestGuid": "31e0606d2edf45d099d85f5f3878841d",
+      "count": 945,
       "stale": false,
       "playable": true,
       "verifyReason": "OK"
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/11/28/28f3f322b0be416bb5d6be517419d307-1.jpg",
-      "latest": "《动画大放映》 20261128 06:00",
-      "latestTime": 1795828231366,
-      "latestGuid": "28f3f322b0be416bb5d6be517419d307",
+      "pic": "https://p2.img.cctvpic.com/fmspic/2026/11/28/dfd0a4fafb8f429995f684c2d1cbdd51-1.jpg",
+      "latest": "《动画大放映》 20261128 17:00",
+      "latestTime": 1795866866755,
+      "latestGuid": "dfd0a4fafb8f429995f684c2d1cbdd51",
       "count": 1000,
       "stale": false,
       "playable": true,
