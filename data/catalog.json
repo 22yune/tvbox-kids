@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:40:51.541Z",
+  "updatedAt": "2026-12-03T20:13:24.448Z",
   "source": "cctv",
   "series": [
     {
@@ -29,10 +29,10 @@
         "情绪"
       ],
       "desc": "面向低幼宝宝的启蒙栏目，包含儿歌、律动、认知游戏和生活习惯。建议家长陪伴观看。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/02/6d9656ed0ed54b1c9d154386064a5aff-1.jpg",
-      "latest": "《小小智慧树》 20261202",
-      "latestTime": 1796174672897,
-      "latestGuid": "6d9656ed0ed54b1c9d154386064a5aff",
+      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/03/81c69c1611154eb786b483427849b29c-1.jpg",
+      "latest": "《小小智慧树》 20261203",
+      "latestTime": 1796264074643,
+      "latestGuid": "81c69c1611154eb786b483427849b29c",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -65,14 +65,14 @@
         "情绪"
       ],
       "desc": "央视少儿经典幼儿栏目，涵盖手工、儿歌、生活习惯和情绪认知。",
-      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/02/7a25561dc7f94cc9833effb4e725b6a0-1.jpg",
-      "latest": "《智慧树》 20261202",
-      "latestTime": 1796217395228,
-      "latestGuid": "7a25561dc7f94cc9833effb4e725b6a0",
+      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/03/5968dacacee647dc8fb2b7a1d7244a18-1.jpg",
+      "latest": "《智慧树》 20261203",
+      "latestTime": 1796297792896,
+      "latestGuid": "5968dacacee647dc8fb2b7a1d7244a18",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-qqb",
@@ -103,8 +103,8 @@
       "latestGuid": "31e0606d2edf45d099d85f5f3878841d",
       "count": 945,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dfc",
@@ -135,8 +135,8 @@
       "latestGuid": "2d176321eb12478a94a54a3d60628d60",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dhc",
@@ -164,8 +164,8 @@
       "latestGuid": "22b435a67e2a4ded3a34c9a1ab8fd925",
       "count": 987,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dhdfy",
@@ -187,14 +187,14 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/02/2a59fe86fafa495dbaa941782f739475-1.jpg",
-      "latest": "《动画大放映》 20261202 18:35 2/2",
-      "latestTime": 1796222192912,
-      "latestGuid": "2a59fe86fafa495dbaa941782f739475",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/03/61863599b47940388e28a046c8b5bded-1.jpg",
+      "latest": "《动画大放映》 20261203 18:35 2/2",
+      "latestTime": 1796310512950,
+      "latestGuid": "61863599b47940388e28a046c8b5bded",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-kldb",
@@ -247,14 +247,14 @@
         "艺术"
       ],
       "desc": "少儿音乐节目，适合音乐启蒙、节奏训练和舞台表达。",
-      "pic": "https://p3.img.cctvpic.com/fmspic/2026/11/26/ecd1574e38774508bae385a2563981ff-1.jpg",
-      "latest": "《音乐快递》 20261126",
-      "latestTime": 1795656987546,
-      "latestGuid": "ecd1574e38774508bae385a2563981ff",
-      "count": 867,
+      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/03/a803fff069444ee1b9880de106a7930d-1.jpg",
+      "latest": "《音乐快递》 20261203",
+      "latestTime": 1796261073951,
+      "latestGuid": "a803fff069444ee1b9880de106a7930d",
+      "count": 868,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dwhhb",
@@ -280,8 +280,8 @@
       "latestGuid": "73cd0db2a8e445cab939a349d1ea1efc",
       "count": 110,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-kxdwy",
@@ -307,8 +307,8 @@
       "latestGuid": "4353f07638dd454e8d236f5a0fca3a0f",
       "count": 367,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-zmkm",
@@ -337,8 +337,8 @@
       "latestGuid": "044bd87d02804f6c9380eee5ee52ddad",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-yxtk",
@@ -399,8 +399,8 @@
       "latestGuid": "9a0417232e5d464b96bb91ade3d6481f",
       "count": 595,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dsqxs",
@@ -429,8 +429,8 @@
       "latestGuid": "10ea63ad6eb04553b0de17a46a2f9b63",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-szdm",
@@ -481,14 +481,14 @@
         "人文"
       ],
       "desc": "用孩子的视角讲新闻，适合培养信息理解和公共表达。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/02/b9536855ddae45e992ce435b63158784-1.jpg",
-      "latest": "《新闻袋袋裤》 20261202",
-      "latestTime": 1796175392287,
-      "latestGuid": "b9536855ddae45e992ce435b63158784",
+      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/03/2905d82209864620922cf1f42407b73f-1.jpg",
+      "latest": "《新闻袋袋裤》 20261203",
+      "latestTime": 1796263113014,
+      "latestGuid": "2905d82209864620922cf1f42407b73f",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-gsldzg",
@@ -515,8 +515,8 @@
       "latestGuid": "4e63d21d0a8648b29cfd41a290dc6ded",
       "count": 11,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-djldzg",
@@ -572,8 +572,8 @@
       "latestGuid": "4d6bf8f676aa44f0af8b3b915c6f6178",
       "count": 10,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     }
   ]
 }
