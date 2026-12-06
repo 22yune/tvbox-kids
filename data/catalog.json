@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:53:35.680Z",
+  "updatedAt": "2026-12-06T01:00:15.238Z",
   "source": "cctv",
   "series": [
     {
@@ -35,8 +35,8 @@
       "latestGuid": "9411afe049264302a38eb3de31f14632",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-zhs",
@@ -71,8 +71,8 @@
       "latestGuid": "46195046cccd434cbfe77bd508931ed1",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-qqb",
@@ -97,14 +97,14 @@
         "艺术"
       ],
       "desc": "以游戏、歌唱和动手活动为主的幼儿节目，适合培养节奏感、形状认知和表达。",
-      "pic": "https://p5.img.cctvpic.com/fmspic/2026/11/28/31e0606d2edf45d099d85f5f3878841d-1.jpg",
-      "latest": "《七巧板》 20261128 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
-      "latestTime": 1795834351817,
-      "latestGuid": "31e0606d2edf45d099d85f5f3878841d",
-      "count": 945,
+      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/05/506f5211d86f4ccb9323fe8b55b41ae3-1.jpg",
+      "latest": "《七巧板》 20261205 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
+      "latestTime": 1796449955468,
+      "latestGuid": "506f5211d86f4ccb9323fe8b55b41ae3",
+      "count": 946,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dfc",
@@ -135,8 +135,8 @@
       "latestGuid": "2d176321eb12478a94a54a3d60628d60",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dhc",
@@ -164,8 +164,8 @@
       "latestGuid": "22b435a67e2a4ded3a34c9a1ab8fd925",
       "count": 987,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dhdfy",
@@ -187,14 +187,14 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/05/f1030eca693945dbb5626ed6437b28a8-1.jpg",
-      "latest": "《动画大放映》 20261205 06:00",
-      "latestTime": 1796434595447,
-      "latestGuid": "f1030eca693945dbb5626ed6437b28a8",
+      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/05/66083b7d64fa45ce94ee1de08ba554f2-1.jpg",
+      "latest": "《动画大放映》 20261205 17:00",
+      "latestTime": 1796471315605,
+      "latestGuid": "66083b7d64fa45ce94ee1de08ba554f2",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-kldb",
@@ -224,8 +224,8 @@
       "latestGuid": "553bbcc9b18541a6a54378859fb5efc8",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-yykd",
@@ -253,8 +253,8 @@
       "latestGuid": "a803fff069444ee1b9880de106a7930d",
       "count": 868,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dwhhb",
@@ -307,8 +307,8 @@
       "latestGuid": "4353f07638dd454e8d236f5a0fca3a0f",
       "count": 367,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-zmkm",
@@ -337,8 +337,8 @@
       "latestGuid": "044bd87d02804f6c9380eee5ee52ddad",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-yxtk",
@@ -369,8 +369,8 @@
       "latestGuid": "75c4efe5e9d34bae859621590ffc42d6",
       "count": 854,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-kw72b",
