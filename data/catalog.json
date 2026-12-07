@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:00:15.238Z",
+  "updatedAt": "2026-12-07T01:16:21.438Z",
   "source": "cctv",
   "series": [
     {
@@ -35,8 +35,8 @@
       "latestGuid": "9411afe049264302a38eb3de31f14632",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-zhs",
@@ -71,8 +71,8 @@
       "latestGuid": "46195046cccd434cbfe77bd508931ed1",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-qqb",
@@ -103,8 +103,8 @@
       "latestGuid": "506f5211d86f4ccb9323fe8b55b41ae3",
       "count": 946,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dfc",
@@ -135,8 +135,8 @@
       "latestGuid": "2d176321eb12478a94a54a3d60628d60",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dhc",
@@ -164,8 +164,8 @@
       "latestGuid": "22b435a67e2a4ded3a34c9a1ab8fd925",
       "count": 987,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dhdfy",
@@ -187,14 +187,14 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/05/66083b7d64fa45ce94ee1de08ba554f2-1.jpg",
-      "latest": "《动画大放映》 20261205 17:00",
-      "latestTime": 1796471315605,
-      "latestGuid": "66083b7d64fa45ce94ee1de08ba554f2",
+      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/06/d6a84f1ef37449a68b1c2a90aa3fddbb-1.jpg",
+      "latest": "《动画大放映》 20261206 17:10",
+      "latestTime": 1796560956918,
+      "latestGuid": "d6a84f1ef37449a68b1c2a90aa3fddbb",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-kldb",
@@ -224,8 +224,8 @@
       "latestGuid": "553bbcc9b18541a6a54378859fb5efc8",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-yykd",
@@ -253,8 +253,8 @@
       "latestGuid": "a803fff069444ee1b9880de106a7930d",
       "count": 868,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dwhhb",
@@ -307,8 +307,8 @@
       "latestGuid": "4353f07638dd454e8d236f5a0fca3a0f",
       "count": 367,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-zmkm",
@@ -337,8 +337,8 @@
       "latestGuid": "044bd87d02804f6c9380eee5ee52ddad",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-yxtk",
@@ -369,8 +369,8 @@
       "latestGuid": "75c4efe5e9d34bae859621590ffc42d6",
       "count": 854,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-kw72b",
@@ -537,11 +537,11 @@
         "纪录片"
       ],
       "desc": "以戏剧方式讲述典籍故事，适合高年级人文启蒙，建议亲子讨论。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/11/29/ca731d42d61d40a188098f7d77d9fc6d-1.jpg",
-      "latest": "《典籍里的中国》焕新季 20261129 《海国图志》",
-      "latestTime": 1795961427322,
-      "latestGuid": "ca731d42d61d40a188098f7d77d9fc6d",
-      "count": 24,
+      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/06/8a514201de02480cb6844893f7a3c6d3-1.jpg",
+      "latest": "《典籍里的中国》焕新季 20261206 《三国演义》",
+      "latestTime": 1796566357197,
+      "latestGuid": "8a514201de02480cb6844893f7a3c6d3",
+      "count": 25,
       "stale": false,
       "playable": true,
       "verifyReason": "OK"
