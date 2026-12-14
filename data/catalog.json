@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:00:16.757Z",
+  "updatedAt": "2026-12-14T08:38:27.356Z",
   "source": "cctv",
   "series": [
     {
@@ -29,10 +29,10 @@
         "情绪"
       ],
       "desc": "面向低幼宝宝的启蒙栏目，包含儿歌、律动、认知游戏和生活习惯。建议家长陪伴观看。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/11/8b4149569493467f9b7b3bdc5299f152-1.jpg",
-      "latest": "《小小智慧树》 20261211",
-      "latestTime": 1796961043335,
-      "latestGuid": "8b4149569493467f9b7b3bdc5299f152",
+      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/14/1131071918ed444ba34a0c667a589988-1.jpg",
+      "latest": "《小小智慧树》 20261214",
+      "latestTime": 1797213767572,
+      "latestGuid": "1131071918ed444ba34a0c667a589988",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -71,8 +71,8 @@
       "latestGuid": "77f83d79f25b4cbdb133e97f2209ba05",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-qqb",
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/13/b8f1a79e4eeb4e1ea6c36794490215b2-1.jpg",
-      "latest": "《动画大放映》 20261213 08:45 2/2",
-      "latestTime": 1797136007299,
-      "latestGuid": "b8f1a79e4eeb4e1ea6c36794490215b2",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/14/1e6fd99e1c214521a51a1aa51eb66ac6-1.jpg",
+      "latest": "《动画大放映》 20261214 14:05",
+      "latestTime": 1797234528536,
+      "latestGuid": "1e6fd99e1c214521a51a1aa51eb66ac6",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -363,11 +363,11 @@
         "科技"
       ],
       "desc": "少儿创意与发明类节目，适合培养工程思维和动手能力。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/07/bb2a5e86c5824229b38fa3e6347a65a8-1.jpg",
-      "latest": "《异想天开》 20261207 小小非遗传承人",
-      "latestTime": 1796610998015,
-      "latestGuid": "bb2a5e86c5824229b38fa3e6347a65a8",
-      "count": 855,
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/14/dae2de5946e64cd4aa80cbdf0a34dcc8-1.jpg",
+      "latest": "《异想天开》 20261214",
+      "latestTime": 1797211967535,
+      "latestGuid": "dae2de5946e64cd4aa80cbdf0a34dcc8",
+      "count": 856,
       "stale": false,
       "playable": true,
       "verifyReason": "OK"
@@ -481,10 +481,10 @@
         "人文"
       ],
       "desc": "用孩子的视角讲新闻，适合培养信息理解和公共表达。",
-      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/11/7c7309b2b79b45f89b1c90b84492eef9-1.jpg",
-      "latest": "《新闻袋袋裤》 20261211",
-      "latestTime": 1796952883690,
-      "latestGuid": "7c7309b2b79b45f89b1c90b84492eef9",
+      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/14/97c11fc0b37b48f4bb0bc2692d0293ff-1.jpg",
+      "latest": "《新闻袋袋裤》 20261214",
+      "latestTime": 1797212928549,
+      "latestGuid": "97c11fc0b37b48f4bb0bc2692d0293ff",
       "count": 1000,
       "stale": false,
       "playable": true,
