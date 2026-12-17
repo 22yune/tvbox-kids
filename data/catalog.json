@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:58:01.676Z",
+  "updatedAt": "2026-12-17T22:53:33.581Z",
   "source": "cctv",
   "series": [
     {
@@ -29,10 +29,10 @@
         "情绪"
       ],
       "desc": "面向低幼宝宝的启蒙栏目，包含儿歌、律动、认知游戏和生活习惯。建议家长陪伴观看。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/16/f4310ab9e383479989bf593e4bbe59f6-1.jpg",
-      "latest": "《小小智慧树》 20261216",
-      "latestTime": 1797393770885,
-      "latestGuid": "f4310ab9e383479989bf593e4bbe59f6",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/17/2339a586aeaf4a2d885f423d8fa38455-1.jpg",
+      "latest": "《小小智慧树》 20261217",
+      "latestTime": 1797494931993,
+      "latestGuid": "2339a586aeaf4a2d885f423d8fa38455",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -65,10 +65,10 @@
         "情绪"
       ],
       "desc": "央视少儿经典幼儿栏目，涵盖手工、儿歌、生活习惯和情绪认知。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/16/1887c0d14dcd4f128b4d0242956ba061-1.jpg",
-      "latest": "《智慧树》 20261216",
-      "latestTime": 1797422330492,
-      "latestGuid": "1887c0d14dcd4f128b4d0242956ba061",
+      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/17/2a5d84d7ea5241c8b67bba58823a8f29-1.jpg",
+      "latest": "《智慧树》 20261217",
+      "latestTime": 1797504771549,
+      "latestGuid": "2a5d84d7ea5241c8b67bba58823a8f29",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -103,8 +103,8 @@
       "latestGuid": "a1017cfab1ea40e2a7178dc326a781fe",
       "count": 947,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dfc",
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/16/522bc6684c504ab4b72ecc72a2f34ea3-1.jpg",
-      "latest": "《动画大放映》 20261216 18:35 2/2",
-      "latestTime": 1797432530633,
-      "latestGuid": "522bc6684c504ab4b72ecc72a2f34ea3",
+      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/17/1ce3952e2aeb43ff937508057acf1354-1.jpg",
+      "latest": "《动画大放映》 20261217 18:35 2/2",
+      "latestTime": 1797516291697,
+      "latestGuid": "1ce3952e2aeb43ff937508057acf1354",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -247,11 +247,11 @@
         "艺术"
       ],
       "desc": "少儿音乐节目，适合音乐启蒙、节奏训练和舞台表达。",
-      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/10/0e057912544b43dbb8b8dc3a1d35e722-1.jpg",
-      "latest": "《音乐快递》 20261210",
-      "latestTime": 1796883162314,
-      "latestGuid": "0e057912544b43dbb8b8dc3a1d35e722",
-      "count": 869,
+      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/17/28e1123df154494bb0b389358972418e-1.jpg",
+      "latest": "《音乐快递》 20261217",
+      "latestTime": 1797493251350,
+      "latestGuid": "28e1123df154494bb0b389358972418e",
+      "count": 870,
       "stale": false,
       "playable": true,
       "verifyReason": "OK"
@@ -481,10 +481,10 @@
         "人文"
       ],
       "desc": "用孩子的视角讲新闻，适合培养信息理解和公共表达。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/16/5b4f43dcfbe34d158844d85d1a440c36-1.jpg",
-      "latest": "《新闻袋袋裤》 20261216",
-      "latestTime": 1797385010111,
-      "latestGuid": "5b4f43dcfbe34d158844d85d1a440c36",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/17/cbdc31326b9c4ddb8e470bd54e210e65-1.jpg",
+      "latest": "《新闻袋袋裤》 20261217",
+      "latestTime": 1797471891511,
+      "latestGuid": "cbdc31326b9c4ddb8e470bd54e210e65",
       "count": 1000,
       "stale": false,
       "playable": true,
