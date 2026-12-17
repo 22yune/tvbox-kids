@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:56:58.347Z",
+  "updatedAt": "2026-12-17T00:58:01.676Z",
   "source": "cctv",
   "series": [
     {
@@ -65,14 +65,14 @@
         "情绪"
       ],
       "desc": "央视少儿经典幼儿栏目，涵盖手工、儿歌、生活习惯和情绪认知。",
-      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/15/16c34f64fb414f63b7c80375a155ed3c-1.jpg",
-      "latest": "《智慧树》 20261215",
-      "latestTime": 1797335209608,
-      "latestGuid": "16c34f64fb414f63b7c80375a155ed3c",
+      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/16/1887c0d14dcd4f128b4d0242956ba061-1.jpg",
+      "latest": "《智慧树》 20261216",
+      "latestTime": 1797422330492,
+      "latestGuid": "1887c0d14dcd4f128b4d0242956ba061",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-qqb",
@@ -103,8 +103,8 @@
       "latestGuid": "a1017cfab1ea40e2a7178dc326a781fe",
       "count": 947,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dfc",
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/16/dc8cc2be67c44dbe8b8c888f4ecb0c4d-1.jpg",
-      "latest": "《动画大放映》 20261216 13:30",
-      "latestTime": 1797411290406,
-      "latestGuid": "dc8cc2be67c44dbe8b8c888f4ecb0c4d",
+      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/16/522bc6684c504ab4b72ecc72a2f34ea3-1.jpg",
+      "latest": "《动画大放映》 20261216 18:35 2/2",
+      "latestTime": 1797432530633,
+      "latestGuid": "522bc6684c504ab4b72ecc72a2f34ea3",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -393,11 +393,11 @@
         "科技"
       ],
       "desc": "少儿创意改造与手工节目，适合亲子一起动手实践。",
-      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/09/414ee2f45dce4040bd4838f81fbd4b50-1.jpg",
-      "latest": "《看我72变》 20261209 创意少年 大美成都 创意有我",
-      "latestTime": 1796812000247,
-      "latestGuid": "414ee2f45dce4040bd4838f81fbd4b50",
-      "count": 596,
+      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/16/90634603f59640ef940802c4df3b13b8-1.jpg",
+      "latest": "《看我72变》 20261216 创意少年 大美西安 创意有我",
+      "latestTime": 1797417770303,
+      "latestGuid": "90634603f59640ef940802c4df3b13b8",
+      "count": 597,
       "stale": false,
       "playable": true,
       "verifyReason": "OK"
