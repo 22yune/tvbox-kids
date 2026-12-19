@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:52:31.086Z",
+  "updatedAt": "2026-12-19T22:16:23.145Z",
   "source": "cctv",
   "series": [
     {
@@ -97,11 +97,11 @@
         "艺术"
       ],
       "desc": "以游戏、歌唱和动手活动为主的幼儿节目，适合培养节奏感、形状认知和表达。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/12/a1017cfab1ea40e2a7178dc326a781fe-1.jpg",
-      "latest": "《七巧板》 20261212 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
-      "latestTime": 1797044684782,
-      "latestGuid": "a1017cfab1ea40e2a7178dc326a781fe",
-      "count": 947,
+      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/19/de2f8d5db0fb40dca34a934465dcd71c-1.jpg",
+      "latest": "《七巧板》 20261219 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
+      "latestTime": 1797646254175,
+      "latestGuid": "de2f8d5db0fb40dca34a934465dcd71c",
+      "count": 948,
       "stale": false,
       "playable": false,
       "verifyReason": "fetch failed"
@@ -164,8 +164,8 @@
       "latestGuid": "22b435a67e2a4ded3a34c9a1ab8fd925",
       "count": 987,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dhdfy",
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/18/ff8fee6c15a4491e81baa21ae253874e-1.jpg",
-      "latest": "《动画大放映》 20261218 18:35 2/2",
-      "latestTime": 1797606772040,
-      "latestGuid": "ff8fee6c15a4491e81baa21ae253874e",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/19/51f8bb41c52c469fa13a299b2fcd6305-1.jpg",
+      "latest": "《动画大放映》 20261219 17:00",
+      "latestTime": 1797686694112,
+      "latestGuid": "51f8bb41c52c469fa13a299b2fcd6305",
       "count": 1000,
       "stale": false,
       "playable": false,
@@ -253,8 +253,8 @@
       "latestGuid": "28e1123df154494bb0b389358972418e",
       "count": 870,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-dwhhb",
@@ -307,8 +307,8 @@
       "latestGuid": "b9ddf79c3f164d7388fa3270e92aebfa",
       "count": 369,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-zmkm",
@@ -337,8 +337,8 @@
       "latestGuid": "044bd87d02804f6c9380eee5ee52ddad",
       "count": 1000,
       "stale": false,
-      "playable": true,
-      "verifyReason": "OK"
+      "playable": false,
+      "verifyReason": "fetch failed"
     },
     {
       "id": "cctv-yxtk",
@@ -369,8 +369,8 @@
       "latestGuid": "dae2de5946e64cd4aa80cbdf0a34dcc8",
       "count": 856,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-kw72b",
@@ -458,8 +458,8 @@
       "latestGuid": "8e9c099e3baa433aaea90519ee51a57e",
       "count": 18,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-xwddk",
@@ -515,8 +515,8 @@
       "latestGuid": "4e63d21d0a8648b29cfd41a290dc6ded",
       "count": 11,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-djldzg",
