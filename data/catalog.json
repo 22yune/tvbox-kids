@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:28:17.345Z",
+  "updatedAt": "2026-12-26T22:51:10.832Z",
   "source": "cctv",
   "series": [
     {
@@ -35,8 +35,8 @@
       "latestGuid": "7aee2186d76d4c0aaea85587bea85c66",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-zhs",
@@ -71,8 +71,8 @@
       "latestGuid": "31e90f2f4a2646ff80d1fe01709fbe8c",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-qqb",
@@ -97,11 +97,11 @@
         "艺术"
       ],
       "desc": "以游戏、歌唱和动手活动为主的幼儿节目，适合培养节奏感、形状认知和表达。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/19/de2f8d5db0fb40dca34a934465dcd71c-1.jpg",
-      "latest": "《七巧板》 20261219 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
-      "latestTime": 1797646254175,
-      "latestGuid": "de2f8d5db0fb40dca34a934465dcd71c",
-      "count": 948,
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/26/6742f66b580a4e54a1c847fffc6aea83-1.jpg",
+      "latest": "《七巧板》 20261226 快乐宝贝爱唱歌 汇聚童心 欢唱童年",
+      "latestTime": 1798248303275,
+      "latestGuid": "6742f66b580a4e54a1c847fffc6aea83",
+      "count": 949,
       "stale": false,
       "playable": true,
       "verifyReason": "OK"
@@ -135,8 +135,8 @@
       "latestGuid": "b60c0ba3170942949039bcf654b9af74",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dhc",
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/25/86294d763b69466aa78c2102d4e78d43-1.jpg",
-      "latest": "《动画大放映》 20261225 18:35 2/2",
-      "latestTime": 1798212902599,
-      "latestGuid": "86294d763b69466aa78c2102d4e78d43",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/26/0a14c7f365df47d3ae6cb40718c788b2-1.jpg",
+      "latest": "《动画大放映》 20261226 17:00",
+      "latestTime": 1798288263409,
+      "latestGuid": "0a14c7f365df47d3ae6cb40718c788b2",
       "count": 1000,
       "stale": false,
       "playable": true,
