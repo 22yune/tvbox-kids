@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:51:10.832Z",
+  "updatedAt": "2026-12-27T22:56:59.283Z",
   "source": "cctv",
   "series": [
     {
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/26/0a14c7f365df47d3ae6cb40718c788b2-1.jpg",
-      "latest": "《动画大放映》 20261226 17:00",
-      "latestTime": 1798288263409,
-      "latestGuid": "0a14c7f365df47d3ae6cb40718c788b2",
+      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/27/2919b95e74764d5397b13a1e450203e4-1.jpg",
+      "latest": "《动画大放映》 20261227 17:10",
+      "latestTime": 1798371785797,
+      "latestGuid": "2919b95e74764d5397b13a1e450203e4",
       "count": 1000,
       "stale": false,
       "playable": true,
