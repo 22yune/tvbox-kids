@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:47:34.790Z",
+  "updatedAt": "2027-01-02T00:48:21.941Z",
   "source": "cctv",
   "series": [
     {
@@ -29,14 +29,14 @@
         "情绪"
       ],
       "desc": "面向低幼宝宝的启蒙栏目，包含儿歌、律动、认知游戏和生活习惯。建议家长陪伴观看。",
-      "pic": "https://p2.img.cctvpic.com/fmspic/2026/12/31/a743b3eb3fcb4fafae1b447d7df1ff33-1.jpg",
-      "latest": "《小小智慧树》 20261231",
-      "latestTime": 1798687390500,
-      "latestGuid": "a743b3eb3fcb4fafae1b447d7df1ff33",
+      "pic": "https://p4.img.cctvpic.com/fmspic/2027/01/01/ac9c2cda05974d3f890b447d5a087624-1.jpg",
+      "latest": "《小小智慧树》 20270101",
+      "latestTime": 1798770671661,
+      "latestGuid": "ac9c2cda05974d3f890b447d5a087624",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-zhs",
@@ -65,10 +65,10 @@
         "情绪"
       ],
       "desc": "央视少儿经典幼儿栏目，涵盖手工、儿歌、生活习惯和情绪认知。",
-      "pic": "https://p5.img.cctvpic.com/fmspic/2026/12/31/a9e67d7857814317a9d73b020fe31f1a-1.jpg",
-      "latest": "《智慧树》 20261231",
-      "latestTime": 1798721230377,
-      "latestGuid": "a9e67d7857814317a9d73b020fe31f1a",
+      "pic": "https://p2.img.cctvpic.com/fmspic/2027/01/01/d28605acb7f14efdb4cf904e3acec95d-1.jpg",
+      "latest": "《智慧树》 20270101",
+      "latestTime": 1798807391250,
+      "latestGuid": "d28605acb7f14efdb4cf904e3acec95d",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -129,14 +129,14 @@
         "艺术"
       ],
       "desc": "央视少儿综合栏目，包含动画、游戏、儿童剧和成长话题。",
-      "pic": "https://p4.img.cctvpic.com/fmspic/2026/12/29/71ec8e9f42724ebcb69f2682c75b2f4b-1.jpg",
-      "latest": "《大风车》 20261229",
-      "latestTime": 1798513627186,
-      "latestGuid": "71ec8e9f42724ebcb69f2682c75b2f4b",
+      "pic": "https://p3.img.cctvpic.com/fmspic/2027/01/01/a5b9820616074738a9acdab07cfa0aeb-1.jpg",
+      "latest": "《大风车》 20270101 动物欢乐多·奇妙迎新岁",
+      "latestTime": 1798820951190,
+      "latestGuid": "a5b9820616074738a9acdab07cfa0aeb",
       "count": 1000,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dhc",
@@ -187,10 +187,10 @@
         "动画"
       ],
       "desc": "央视少儿动画连播栏目，按日期更新，适合作为日常动画入口。",
-      "pic": "https://p3.img.cctvpic.com/fmspic/2026/12/31/8133ee812e2043b5bb208b41a7555c99-1.jpg",
-      "latest": "《动画大放映》 20261231 21:15",
-      "latestTime": 1798731070338,
-      "latestGuid": "8133ee812e2043b5bb208b41a7555c99",
+      "pic": "https://p3.img.cctvpic.com/fmspic/2027/01/01/4ebdc4b4f7364f0c8c39b0f4f1a24131-1.jpg",
+      "latest": "《动画大放映》 20270101 18:35 2/2",
+      "latestTime": 1798820471023,
+      "latestGuid": "4ebdc4b4f7364f0c8c39b0f4f1a24131",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -253,8 +253,8 @@
       "latestGuid": "8ad2d018f073452e94c67f2208e116ba",
       "count": 872,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-dwhhb",
@@ -369,8 +369,8 @@
       "latestGuid": "6a776127017f405ea54e4bf6cd81e5c5",
       "count": 858,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     },
     {
       "id": "cctv-kw72b",
@@ -481,10 +481,10 @@
         "人文"
       ],
       "desc": "用孩子的视角讲新闻，适合培养信息理解和公共表达。",
-      "pic": "https://p1.img.cctvpic.com/fmspic/2026/12/31/02f8fb9fac344106b5eccad3f1c873b9-1.jpg",
-      "latest": "《新闻袋袋裤》 20261231",
-      "latestTime": 1798680310396,
-      "latestGuid": "02f8fb9fac344106b5eccad3f1c873b9",
+      "pic": "https://p5.img.cctvpic.com/fmspic/2027/01/01/d32bf1ea6c594b03aeb5eea9a737bd13-1.jpg",
+      "latest": "《新闻袋袋裤》 20270101",
+      "latestTime": 1798766352121,
+      "latestGuid": "d32bf1ea6c594b03aeb5eea9a737bd13",
       "count": 1000,
       "stale": false,
       "playable": true,
@@ -572,8 +572,8 @@
       "latestGuid": "4d6bf8f676aa44f0af8b3b915c6f6178",
       "count": 10,
       "stale": false,
-      "playable": false,
-      "verifyReason": "fetch failed"
+      "playable": true,
+      "verifyReason": "OK"
     }
   ]
 }
